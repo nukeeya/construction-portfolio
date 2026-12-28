@@ -1,0 +1,6 @@
+# Local reference material and temporary files
+/company asset/
+/example/
+.tmp*/
+Thumbs.db
+.DS_Store
